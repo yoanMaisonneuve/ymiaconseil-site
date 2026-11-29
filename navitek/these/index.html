@@ -142,7 +142,7 @@ v.addEventListener('change',function(){a.playbackRate=parseFloat(v.value);});})(
     <div><b>204</b><span>cahiers de recherche, du 06.10 au 29 novembre 2026</span></div>
     <div><b>1 452</b><span>prédictions écrites avant l'essai</span></div>
     <div><b>727</b><span>réfutées : on les publie aussi</span></div>
-    <div><b>43,9&nbsp;G</b><span>pas de simulation (1483 apprentissages)</span></div>
+    <div><b>44,7&nbsp;G</b><span>pas de simulation (1493 apprentissages)</span></div>
     <div><b>134</b><span>erreurs notées, chacune avec sa règle</span></div>
   </div>
   <div class='encadre' style='margin-top:18px'><h3>Télécharger, pour s'en servir</h3><p>Le modèle de marche le plus récent (version 2026.11.18.1, L20c-elan) et ses données&nbsp;: les poids, le même réseau en ONNX, le robot pour MuJoCo, le code et les 90 départs du banc. Licences ouvertes.</p><p><a class='bouton' href='../telechargements/2026.11.18.1/navitek-n0.1-marche-2026.11.18.1-modele.zip'>Le modèle (0,94&nbsp;Mo)</a> <a class='bouton b2' href='../telechargements/2026.11.18.1/navitek-n0.1-marche-2026.11.18.1-donnees.zip'>Les données (8,28&nbsp;Mo)</a> <a href='../telechargements/'>toutes les versions</a></p></div>
@@ -161,11 +161,11 @@ escalier de cinq marches de 1&nbsp;cm, et une marche qui atteint la cible&nbsp;:
 (le genou à 4,7°) à 10&nbsp;cm/s, à la vitesse demandée, partie lancée dans le grand pas (score 0,95)&nbsp;; elle marche aussi à 15 et
 20&nbsp;cm/s. Nous
 montrons aussi pourquoi notre première référence ne posait pas le talon jambe tendue (la cheville de N0.1 est près de l'avant de son
-pied) et comment la corriger. Vers la course, notre record est de 61,9&nbsp;cm/s (25 robots debout sur 30&nbsp;; 60,8 avec les 30), né de zéro le 28 novembre, repris deux fois la nuit suivante,
-en imitant une course humaine ramenée à sa taille, avec une récompense qui paie l'avance plutôt que la tenue&nbsp;: 103&nbsp;% de notre
+pied) et comment la corriger. Vers la course, notre record est de 63,2&nbsp;cm/s (29 robots debout sur 30&nbsp;; 61,9 avec les 30), né de zéro le 28 novembre, repris trois fois la nuit suivante,
+en imitant une course humaine ramenée à sa taille, avec une récompense qui paie l'avance plutôt que la tenue&nbsp;: 105&nbsp;% de notre
 objectif de 60&nbsp;cm/s. Il ne vole pas encore (aucun pied ne quitte le sol)&nbsp;; rapporté à sa taille par le nombre de Froude, c'est
-une marche vive, 4,5&nbsp;km/h pour un humain de mêmes proportions. Avant, quand on lui laissait monter la cadence, son pas raccourcissait
-d'autant&nbsp;; en imitant la course, il prend 4 pas par seconde et allonge même son pas (15,9&nbsp;cm). Rien n'est encore
+une marche vive, 4,6&nbsp;km/h pour un humain de mêmes proportions. Avant, quand on lui laissait monter la cadence, son pas raccourcissait
+d'autant&nbsp;; en imitant la course, il prend 4 pas par seconde et allonge même son pas (16,4&nbsp;cm). Rien n'est encore
 imprimé&nbsp;: c'est la suite.</p>
 <p class="motscles">Mots-clés&nbsp;: humanoïde imprimé, marche bipède, apprentissage par renforcement, imitation, MuJoCo, servomoteurs SG90,
 science ouverte.</p>
@@ -323,7 +323,8 @@ mêmes proportions, 90&nbsp;cm (R-217 §&nbsp;64).</p>
 <tr><td>La lignée, la nuit du 29 novembre (R249-K2-J3-512-256-128-150210)</td><td>59,9&nbsp;cm/s</td><td>0,168</td><td>4,4&nbsp;km/h</td></tr>
 <tr><td>L'objectif (Yoan, 19 novembre)</td><td>60&nbsp;cm/s</td><td>0,168</td><td>4,4&nbsp;km/h</td></tr>
 <tr><td>Les 30 robots debout, avant l'aube du 29 novembre (R250-D-K2J3)</td><td>60,8&nbsp;cm/s</td><td>0,173</td><td>4,4&nbsp;km/h</td></tr>
-<tr><td>Le record, les bras débloqués, avant l'aube du 29 novembre (R250-D-K2J6)</td><td>61,9&nbsp;cm/s</td><td>0,179</td><td>4,5&nbsp;km/h</td></tr>
+<tr><td>Les bras débloqués, avant l'aube du 29 novembre (R250-D-K2J6)</td><td>61,9&nbsp;cm/s</td><td>0,179</td><td>4,5&nbsp;km/h</td></tr>
+<tr><td>Le record, au petit matin du 29 novembre (R254-D-K2J3, 100&nbsp;cm/s demandés)</td><td>63,2&nbsp;cm/s</td><td>0,187</td><td>4,6&nbsp;km/h</td></tr>
 <tr><td>Là où un humain se met à courir</td><td>103&nbsp;cm/s</td><td>0,5</td><td>7,6&nbsp;km/h</td></tr>
 </tbody></table></div>
 <p>La règle le dit sans détour&nbsp;: 60&nbsp;cm/s n'est pas une course, c'est une marche normale. Le pas y est presque (13,8&nbsp;cm,
@@ -424,8 +425,19 @@ debout sur 30&nbsp;: le record de N0.1</strong>, 103&nbsp;%% de l'objectif fixé
 15,9&nbsp;cm et aucun vol&nbsp;: une marche très rapide. Ses bras balancent large (84°), et il dépense plus&nbsp;: 26&nbsp;W, un coût de
 transport de 8,0 contre 5,0 au record de 59,9.</p>
 <figure><video src="film/n01-record-62cms.mp4" poster="film/n01-record-62cms.jpg" controls playsinline preload="metadata"></video>
-<figcaption><b>Figure 19.</b> Le record, 61,9&nbsp;cm/s (R250-D-K2J6, 80&nbsp;cm/s demandés), au studio&nbsp;: le robot du milieu des 25
+<figcaption><b>Figure 19.</b> Les bras débloqués, 61,9&nbsp;cm/s (R250-D-K2J6, 80&nbsp;cm/s demandés), au studio&nbsp;: le robot du milieu des 25
 restés debout, 6,2&nbsp;m en 10&nbsp;s. Simulé, aux SG90.</figcaption></figure>
+<p><strong>Demander toujours plus (R-253 et R-254, au petit matin du 29).</strong> Reprise une deuxième fois au même seuil (75&nbsp;%%), la
+lignée ne gagne plus de vitesse (−1,0&nbsp;cm/s en médiane de six), mais elle tient mieux debout en haut&nbsp;: deux lignées sur six gardent
+29 robots debout à 90&nbsp;cm/s demandés. Au seuil de 65&nbsp;%%, la commande monte jusqu'au plafond de 90&nbsp;cm/s, et la vitesse avec elle.
+La lignée du record de 56,3, reprise une troisième fois, tient <strong>61,9&nbsp;cm/s à 90 demandés avec les 30 robots debout</strong>&nbsp;;
+jugée plus haut, <strong>63,2&nbsp;cm/s à 100 demandés, 29 debout sur 30&nbsp;: le record de N0.1</strong>, 105&nbsp;%% de l'objectif. Les
+bras bornés, toujours 4 pas par seconde et des pas de 16,4&nbsp;cm, sans vol&nbsp;; et la plus économe des courses rapides&nbsp;: 15&nbsp;W,
+un coût de transport de 4,4, contre 26&nbsp;W et 8,0 pour la lignée des bras débloqués. Le levier n'est pas le temps d'apprentissage
+seul&nbsp;: c'est ce qu'on lui demande.</p>
+<figure><video src="film/n01-record-63cms.mp4" poster="film/n01-record-63cms.jpg" controls playsinline preload="metadata"></video>
+<figcaption><b>Figure 20.</b> Le record, 63,2&nbsp;cm/s (R254-D-K2J3, 100&nbsp;cm/s demandés), au studio&nbsp;: le robot du milieu des 29
+restés debout, 6,3&nbsp;m en 10&nbsp;s. Simulé, aux SG90.</figcaption></figure>
 <p><strong>Le réseau, suite (R-242 §&nbsp;7.1 à §&nbsp;9.1).</strong> Avec un premier pas d'apprentissage dix fois plus petit, les réseaux
 plus larges (1&nbsp;024 neurones) et à 3 ou 4 couches ne s'effondrent plus&nbsp;; à 6 et 10 couches, tout s'effondre encore. Les plus
 gros semblaient aller un peu plus vite que le nôtre (+2,2 et +1,9&nbsp;cm/s, sur six paires)&nbsp;; <strong>sur douze graines neuves
