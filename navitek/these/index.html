@@ -139,10 +139,10 @@ v.addEventListener('change',function(){a.playbackRate=parseFloat(v.value);});})(
     la pointe relevée, le talon arrière levé (la référence refaite le 18 novembre, R-198). Simulé dans MuJoCo, aux couples réels des SG90.</figcaption>
   </figure>
   <div class="chiffres">
-    <div><b>210</b><span>cahiers de recherche, du 06.10 au 29 novembre 2026</span></div>
-    <div><b>1 481</b><span>prédictions écrites avant l'essai</span></div>
+    <div><b>211</b><span>cahiers de recherche, du 06.10 au 29 novembre 2026</span></div>
+    <div><b>1 486</b><span>prédictions écrites avant l'essai</span></div>
     <div><b>747</b><span>réfutées : on les publie aussi</span></div>
-    <div><b>48,2&nbsp;G</b><span>pas de simulation (1549 apprentissages)</span></div>
+    <div><b>48,6&nbsp;G</b><span>pas de simulation (1556 apprentissages)</span></div>
     <div><b>135</b><span>erreurs notées, chacune avec sa règle</span></div>
   </div>
   <div class='encadre' style='margin-top:18px'><h3>Télécharger, pour s'en servir</h3><p>Le modèle de marche le plus récent (version 2026.11.18.1, L20c-elan) et ses données&nbsp;: les poids, le même réseau en ONNX, le robot pour MuJoCo, le code et les 90 départs du banc. Licences ouvertes.</p><p><a class='bouton' href='../telechargements/2026.11.18.1/navitek-n0.1-marche-2026.11.18.1-modele.zip'>Le modèle (0,94&nbsp;Mo)</a> <a class='bouton b2' href='../telechargements/2026.11.18.1/navitek-n0.1-marche-2026.11.18.1-donnees.zip'>Les données (8,28&nbsp;Mo)</a> <a href='../telechargements/'>toutes les versions</a></p></div>
@@ -153,7 +153,7 @@ v.addEventListener('change',function(){a.playbackRate=parseFloat(v.value);});})(
 le pied&nbsp;? Nous l'apprenons en simulation (MuJoCo), sur une seule carte graphique de bureau, par apprentissage par renforcement (PPO), en
 imitant une marche de référence tirée d'une photo d'un pas humain.</p>
 <p>La méthode est celle d'un cahier de laboratoire tenu en public&nbsp;: chaque essai écrit sa prédiction avant de tourner et son verdict
-après (1 481 prédictions dans 210 cahiers&nbsp;: 501 confirmées, 114 en partie, 747 réfutées)&nbsp;; toute mesure
+après (1 486 prédictions dans 211 cahiers&nbsp;: 501 confirmées, 114 en partie, 747 réfutées)&nbsp;; toute mesure
 nouvelle passe d'abord sur un cas dont on connaît la réponse&nbsp;; aucun résultat n'est annoncé avant d'avoir été vu en film. Un score de
 la marche, de 0 à 1, pèse quatre niveaux débloqués dans l'ordre&nbsp;: les grands pas, la vitesse, la fluidité, la sûreté.</p>
 <p>Résultats, à ce jour et en simulation&nbsp;: une marche droite qui obéit à 2, 5 et 10&nbsp;cm/s, un saut amorti depuis 6&nbsp;cm, un
@@ -161,11 +161,11 @@ escalier de cinq marches de 1&nbsp;cm, et une marche qui atteint la cible&nbsp;:
 (le genou à 4,7°) à 10&nbsp;cm/s, à la vitesse demandée, partie lancée dans le grand pas (score 0,95)&nbsp;; elle marche aussi à 15 et
 20&nbsp;cm/s. Nous
 montrons aussi pourquoi notre première référence ne posait pas le talon jambe tendue (la cheville de N0.1 est près de l'avant de son
-pied) et comment la corriger. Vers la course, notre record est de 63,2&nbsp;cm/s (29 robots debout sur 30&nbsp;; 61,9 avec les 30), né de zéro le 28 novembre, repris trois fois la nuit suivante,
+pied) et comment la corriger. Vers la course, notre record est de 64,3&nbsp;cm/s (24 robots debout sur 30&nbsp;; 64,3 aussi avec les 30, sa sœur), né de zéro le 28 novembre, repris cinq fois la nuit et le matin suivants,
 en imitant une course humaine ramenée à sa taille, avec une récompense qui paie l'avance plutôt que la tenue&nbsp;: au-delà de notre
-premier objectif, 60&nbsp;cm/s (105&nbsp;%)&nbsp;; le suivant, depuis le 29 novembre&nbsp;: 75&nbsp;cm/s, deux fois sa taille par seconde. Il ne vole pas encore (aucun pied ne quitte le sol)&nbsp;; rapporté à sa taille par le nombre de Froude, c'est
-une marche vive, 4,6&nbsp;km/h pour un humain de mêmes proportions. Avant, quand on lui laissait monter la cadence, son pas raccourcissait
-d'autant&nbsp;; en imitant la course, il prend 4 pas par seconde et allonge même son pas (16,4&nbsp;cm). Rien n'est encore
+premier objectif, 60&nbsp;cm/s (107&nbsp;%)&nbsp;; le suivant, depuis le 29 novembre&nbsp;: 75&nbsp;cm/s, deux fois sa taille par seconde. Il ne vole pas encore (aucun pied ne quitte le sol)&nbsp;; rapporté à sa taille par le nombre de Froude, c'est
+une marche vive, 4,7&nbsp;km/h pour un humain de mêmes proportions. Avant, quand on lui laissait monter la cadence, son pas raccourcissait
+d'autant&nbsp;; en imitant la course, il prend 4 pas par seconde et allonge même son pas (environ 16&nbsp;cm). Rien n'est encore
 imprimé&nbsp;: c'est la suite.</p>
 <p class="motscles">Mots-clés&nbsp;: humanoïde imprimé, marche bipède, apprentissage par renforcement, imitation, MuJoCo, servomoteurs SG90,
 science ouverte.</p>
@@ -324,7 +324,8 @@ mêmes proportions, 90&nbsp;cm (R-217 §&nbsp;64).</p>
 <tr><td>L'objectif (Yoan, 19 novembre)</td><td>60&nbsp;cm/s</td><td>0,168</td><td>4,4&nbsp;km/h</td></tr>
 <tr><td>Les 30 robots debout, avant l'aube du 29 novembre (R250-D-K2J3)</td><td>60,8&nbsp;cm/s</td><td>0,173</td><td>4,4&nbsp;km/h</td></tr>
 <tr><td>Les bras débloqués, avant l'aube du 29 novembre (R250-D-K2J6)</td><td>61,9&nbsp;cm/s</td><td>0,179</td><td>4,5&nbsp;km/h</td></tr>
-<tr><td>Le record, au petit matin du 29 novembre (R254-D-K2J3, 100&nbsp;cm/s demandés)</td><td>63,2&nbsp;cm/s</td><td>0,187</td><td>4,6&nbsp;km/h</td></tr>
+<tr><td>La plus économe, au petit matin du 29 novembre (R254-D-K2J3, 100&nbsp;cm/s demandés)</td><td>63,2&nbsp;cm/s</td><td>0,187</td><td>4,6&nbsp;km/h</td></tr>
+<tr><td>Le record, avant midi le 29 novembre (R260-A-R258-T-MK2J3, 90&nbsp;cm/s demandés&nbsp;; sa sœur, les 30 debout)</td><td>64,3&nbsp;cm/s</td><td>0,193</td><td>4,7&nbsp;km/h</td></tr>
 <tr><td>L'objectif suivant (Yoan, 29 novembre&nbsp;: deux fois sa taille par seconde)</td><td>75&nbsp;cm/s</td><td>0,263</td><td>5,5&nbsp;km/h</td></tr>
 <tr><td>Là où un humain se met à courir</td><td>103&nbsp;cm/s</td><td>0,5</td><td>7,6&nbsp;km/h</td></tr>
 </tbody></table></div>
@@ -437,8 +438,18 @@ bras bornés, toujours 4 pas par seconde et des pas de 16,4&nbsp;cm, sans vol&nb
 un coût de transport de 4,4, contre 26&nbsp;W et 8,0 pour la lignée des bras débloqués. Le levier n'est pas le temps d'apprentissage
 seul&nbsp;: c'est ce qu'on lui demande.</p>
 <figure><video src="film/n01-record-63cms.mp4" poster="film/n01-record-63cms.jpg" controls playsinline preload="metadata"></video>
-<figcaption><b>Figure 20.</b> Le record, 63,2&nbsp;cm/s (R254-D-K2J3, 100&nbsp;cm/s demandés), au studio&nbsp;: le robot du milieu des 29
+<figcaption><b>Figure 20.</b> La plus économe, 63,2&nbsp;cm/s (R254-D-K2J3, 100&nbsp;cm/s demandés), au studio&nbsp;: le robot du milieu des 29
 restés debout, 6,3&nbsp;m en 10&nbsp;s. Simulé, aux SG90.</figcaption></figure>
+<p><strong>La lignée qui gagne encore (R-253 à R-260, le matin du 29).</strong> Reprises au-delà, trois lignées sur quatre reculent (R-253,
+R-256, R-258). Ce qui n'était pas le mur, mesuré&nbsp;: le plafond de la commande (relevé à 100&nbsp;cm/s, la commande s'arrête d'elle-même
+vers 91), la cadence (forcée à 4,9 pas par seconde, le pas raccourcit d'autant) et la course de référence au-dessus de 60 (arrêtée à 60,
+rien ne change&nbsp;: la question de Yoan). Une seule lignée gagne à chaque reprise, celle du record de 56,3 reprise par la commande au
+seuil 0,85 puis 0,65&nbsp;: reprise une cinquième fois et jugée plus haut (jusqu'à 110&nbsp;cm/s), elle tient <strong>64,3&nbsp;cm/s à 90
+demandés avec les 30 robots debout</strong>, et sa sœur 64,30 avec 24 debout&nbsp;: le record de N0.1, 107&nbsp;%% du premier objectif et 86&nbsp;%%
+du suivant (75&nbsp;cm/s, deux fois sa taille par seconde). 16&nbsp;W, un coût de transport de 4,7&nbsp;; toujours 4 pas par seconde, sans vol.</p>
+<figure><video src="film/n01-record-64cms.mp4" poster="film/n01-record-64cms.jpg" controls playsinline preload="metadata"></video>
+<figcaption><b>Figure 21.</b> Le record, 64,3&nbsp;cm/s avec les 30 robots debout (R260-A-R258-P-MK2J3, 90&nbsp;cm/s demandés), au studio&nbsp;:
+le robot du milieu des 30, 6,4&nbsp;m en 10&nbsp;s. Simulé, aux SG90.</figcaption></figure>
 <p><strong>Le réseau, suite (R-242 §&nbsp;7.1 à §&nbsp;9.1).</strong> Avec un premier pas d'apprentissage dix fois plus petit, les réseaux
 plus larges (1&nbsp;024 neurones) et à 3 ou 4 couches ne s'effondrent plus&nbsp;; à 6 et 10 couches, tout s'effondre encore. Les plus
 gros semblaient aller un peu plus vite que le nôtre (+2,2 et +1,9&nbsp;cm/s, sur six paires)&nbsp;; <strong>sur douze graines neuves
@@ -492,7 +503,7 @@ l'échelle humaine), plafonné, probablement, par la puissance de ses servos&nbs
 §&nbsp;65), le pied payé pour se poser près du point de capture (R-234), et un tendon d'Achille, mou quand le robot marche sur place,
 tendu quand le tibia roule sur le pied (R-235). <strong>Ensuite</strong>&nbsp;: imprimer le premier gabarit,
 mesurer un vrai SG90, et passer du jumeau simulé au robot sur la table.</p><h2 id='annexes' data-chapitre="Annexes"><span class='n'>Annexes</span>Annexes</h2><div class="encadre"><h3>A. Le cahier de recherche</h3>
-<p>210 cahiers et 1 481 prédictions&nbsp;: 501 confirmées, 114 en partie, 747 réfutées, 65 à revoir, 54 en
+<p>211 cahiers et 1 486 prédictions&nbsp;: 501 confirmées, 114 en partie, 747 réfutées, 65 à revoir, 59 en
 attente. Chacun&nbsp;: la question, la prédiction avec sa crédence, le dispositif, le verdict, les films. <a href="/navitek/recherche/">Le
 cahier de recherche</a>.</p></div>
 <div class="encadre"><h3>B. Les films</h3>
