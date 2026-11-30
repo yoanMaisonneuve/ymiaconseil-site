@@ -141,11 +141,11 @@ v.addEventListener('change',function(){a.playbackRate=parseFloat(v.value);});})(
   <div class="chiffres">
     <div><b>213</b><span>cahiers de recherche, du 06.10 au 29 novembre 2026</span></div>
     <div><b>1 501</b><span>prédictions écrites avant l'essai</span></div>
-    <div><b>758</b><span>réfutées : on les publie aussi</span></div>
-    <div><b>50,1&nbsp;G</b><span>pas de simulation (1579 apprentissages)</span></div>
-    <div><b>136</b><span>erreurs notées, chacune avec sa règle</span></div>
+    <div><b>762</b><span>réfutées : on les publie aussi</span></div>
+    <div><b>55,4&nbsp;G</b><span>pas de simulation (1636 apprentissages)</span></div>
+    <div><b>140</b><span>erreurs notées, chacune avec sa règle</span></div>
   </div>
-  <div class='encadre' style='margin-top:18px'><h3>Télécharger, pour s'en servir</h3><p>Le modèle de marche le plus récent (version 2026.11.18.1, L20c-elan) et ses données&nbsp;: les poids, le même réseau en ONNX, le robot pour MuJoCo, le code et les 90 départs du banc. Licences ouvertes.</p><p><a class='bouton' href='../telechargements/2026.11.18.1/navitek-n0.1-marche-2026.11.18.1-modele.zip'>Le modèle (0,94&nbsp;Mo)</a> <a class='bouton b2' href='../telechargements/2026.11.18.1/navitek-n0.1-marche-2026.11.18.1-donnees.zip'>Les données (8,28&nbsp;Mo)</a> <a href='../telechargements/'>toutes les versions</a></p></div>
+  <div class='encadre' style='margin-top:18px'><h3>Télécharger, pour s'en servir</h3><p>Le modèle de marche le plus récent (version 2026.11.29, R263-T-MK2J3-150261) et ses données&nbsp;: les poids, le même réseau en ONNX, le robot pour MuJoCo, le code et tous les départs de son banc. Licences ouvertes.</p><p><a class='bouton' href='../telechargements/2026.11.29/navitek-n0.1-marche-2026.11.29-modele.zip'>Le modèle (2,65&nbsp;Mo)</a> <a class='bouton b2' href='../telechargements/2026.11.29/navitek-n0.1-marche-2026.11.29-donnees.zip'>Les données (7,29&nbsp;Mo)</a> <a href='../telechargements/'>toutes les versions</a></p></div>
 </header>
 <nav aria-label='Table des matières'><p class='code' style='margin-top:4px'>Table des matières</p><ol class='toc'><li><a href='#resume'><span>·</span>Résumé</a></li><li><a href='#ch1'><span>1</span>Introduction</a></li><li><a href='#ch2'><span>2</span>Ce qui existe</a></li><li><a href='#ch3'><span>3</span>Le robot</a></li><li><a href='#ch4'><span>4</span>La méthode</a></li><li><a href='#ch5'><span>5</span>Les résultats</a></li><li><a href='#ch6'><span>6</span>Discussion</a></li><li><a href='#ch7'><span>7</span>Conclusion et suite</a></li><li><a href='#annexes'><span>·</span>Annexes</a></li><li><a href='#declaration'><span>·</span>Déclaration d'usage de l'IA</a></li><li><a href='#references'><span>·</span>Références</a></li></ol></nav><h2 id='resume' data-chapitre="Résumé"><span class='n'>Résumé</span>Résumé</h2><div class="resume">
 <p>Peut-on apprendre à un humanoïde de 37&nbsp;cm, imprimé en plastique et mû par dix-sept servomoteurs de modélisme de 9&nbsp;g (des SG90,
@@ -153,7 +153,7 @@ v.addEventListener('change',function(){a.playbackRate=parseFloat(v.value);});})(
 le pied&nbsp;? Nous l'apprenons en simulation (MuJoCo), sur une seule carte graphique de bureau, par apprentissage par renforcement (PPO), en
 imitant une marche de référence tirée d'une photo d'un pas humain.</p>
 <p>La méthode est celle d'un cahier de laboratoire tenu en public&nbsp;: chaque essai écrit sa prédiction avant de tourner et son verdict
-après (1 501 prédictions dans 213 cahiers&nbsp;: 509 confirmées, 114 en partie, 758 réfutées)&nbsp;; toute mesure
+après (1 501 prédictions dans 213 cahiers&nbsp;: 515 confirmées, 114 en partie, 762 réfutées)&nbsp;; toute mesure
 nouvelle passe d'abord sur un cas dont on connaît la réponse&nbsp;; aucun résultat n'est annoncé avant d'avoir été vu en film. Un score de
 la marche, de 0 à 1, pèse quatre niveaux débloqués dans l'ordre&nbsp;: les grands pas, la vitesse, la fluidité, la sûreté.</p>
 <p>Résultats, à ce jour et en simulation&nbsp;: une marche droite qui obéit à 2, 5 et 10&nbsp;cm/s, un saut amorti depuis 6&nbsp;cm, un
@@ -502,7 +502,7 @@ la simulation ne connaît qu'à moitié. La marche visée demande à la cheville
 cycle&nbsp;; l'inertie de ses rotors n'est pas mesurée. Et à 5&nbsp;cm/s, la marche n'est pas encore dynamique&nbsp;: l'élan seul ne
 porterait le corps par-dessus le pied qu'à 39&nbsp;cm/s.</p>
 <h3>6.3 Les erreurs, comme des données</h3>
-<p>Nous en avons noté 136, chacune avec la règle qu'elle a laissée. Quelques-unes&nbsp;: un saut de 25&nbsp;cm qui était un robot
+<p>Nous en avons noté 140, chacune avec la règle qu'elle a laissée. Quelques-unes&nbsp;: un saut de 25&nbsp;cm qui était un robot
 tombant à travers le sol (E85)&nbsp;; un escalier annoncé sans escalier dans la physique (E101)&nbsp;; un genou «&nbsp;tendu&nbsp;» mesuré
 au mauvais instant (E102)&nbsp;; des numéros de cahier pris deux fois (E103). Une erreur publiée coûte moins qu'une erreur cachée.</p><h2 id='ch7' data-chapitre="7. Conclusion et suite"><span class='n'>Chapitre 7</span>Conclusion et suite</h2><p>Un humanoïde de 37&nbsp;cm aux servos de 9&nbsp;g apprend, en simulation, une marche droite, encaisse une chute, monte de
 petites marches et pose le talon comme un vrai pas humain&nbsp;: 44° entre les jambes, la jambe de devant tendue (le genou à 4,7°), à la
@@ -513,14 +513,14 @@ l'échelle humaine), plafonné, probablement, par la puissance de ses servos&nbs
 §&nbsp;65), le pied payé pour se poser près du point de capture (R-234), et un tendon d'Achille, mou quand le robot marche sur place,
 tendu quand le tibia roule sur le pied (R-235). <strong>Ensuite</strong>&nbsp;: imprimer le premier gabarit,
 mesurer un vrai SG90, et passer du jumeau simulé au robot sur la table.</p><h2 id='annexes' data-chapitre="Annexes"><span class='n'>Annexes</span>Annexes</h2><div class="encadre"><h3>A. Le cahier de recherche</h3>
-<p>213 cahiers et 1 501 prédictions&nbsp;: 509 confirmées, 114 en partie, 758 réfutées, 65 à revoir, 55 en
+<p>213 cahiers et 1 501 prédictions&nbsp;: 515 confirmées, 114 en partie, 762 réfutées, 65 à revoir, 45 en
 attente. Chacun&nbsp;: la question, la prédiction avec sa crédence, le dispositif, le verdict, les films. <a href="/navitek/recherche/">Le
 cahier de recherche</a>.</p></div>
 <div class="encadre"><h3>B. Les films</h3>
 <p>Les meilleures courses de N0.1, filmées au studio&nbsp;: <a href="/navitek/reseaux/">les films de N0.1</a>.</p></div>
 <div class="encadre"><h3>C. Les fichiers et le code</h3>
 <p><strong>Le modèle de marche et ses données</strong>, par version et par date (les poids en PyTorch et en ONNX, le robot pour MuJoCo,
-l'entraîneur, la configuration, les 90 départs du banc), et tous les cahiers en JSON et en CSV&nbsp;: <a href="/navitek/telechargements/">les
+l'entraîneur, la configuration, tous les départs de son banc), et tous les cahiers en JSON et en CSV&nbsp;: <a href="/navitek/telechargements/">les
 téléchargements</a>. Les pièces à imprimer (STL, plateaux 3MF), le schéma électrique et le programme du robot&nbsp;: <a href="/navitek/#fichiers">sur
 la page du robot</a>.</p></div>
 <div class="encadre"><h3>D. Les autres robots</h3>
@@ -569,7 +569,7 @@ robots ouverts, la marche humaine, l'usage de l'IA en recherche.</dd></div>
 <li>Chaque nombre de ces pages est calculé des données par un script, à chaque construction&nbsp;; rien n'est retouché à la main.</li>
 <li>Chaque prédiction est écrite avant l'essai, avec sa crédence&nbsp;; chaque verdict après, réfutations comprises.</li>
 <li>Chaque mesure ou récompense nouvelle passe d'abord sur un cas connu&nbsp;; chaque résultat se regarde en film avant d'être annoncé.</li>
-<li>Chaque erreur est publiée avec la règle qu'elle laisse&nbsp;: 136 à ce jour.</li>
+<li>Chaque erreur est publiée avec la règle qu'elle laisse&nbsp;: 140 à ce jour.</li>
 <li>Chaque référence est vérifiée à sa source&nbsp;: le DOI ou le numéro arXiv mène à l'article cité, avec les auteurs, le volume et
 les pages écrits ici (le 18 novembre 2026).</li>
 <li>Aucune image n'est produite par un modèle génératif&nbsp;: les figures et les films sont des rendus de la simulation ou des graphiques

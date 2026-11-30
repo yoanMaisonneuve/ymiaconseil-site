@@ -8,6 +8,101 @@
  "licence": "CC BY 4.0 (modèles, données, textes) ; MIT (code)",
  "versions": [
   {
+   "version": "2026.11.29",
+   "date": "2026-11-29",
+   "run": "N0.1-R263-T-MK2J3-150261",
+   "titre": "Le record : 65,08 cm/s, les 30 debout",
+   "description": "65,08 cm/s tenus (la médiane des 30 départs, tous debout) à 80 cm/s commandés ; à 90, 11 départs sur 30 debout et 65,0 cm/s ; à 100 et 110, aucun ne tient les 10 s. Quatre pas par seconde de 16,8 cm, jamais les deux pieds en l'air : une marche très rapide, pas un jogging. 80 millions de pas de plus sur une lignée de sept apprentissages (480 millions depuis zéro), les élastiques aux chevilles et aux hanches, les bras libres, à 4,8 V (R-263).",
+   "score": null,
+   "juge_10cms": null,
+   "juge_5cms": null,
+   "course": {
+    "banc": "banc-course-80-110",
+    "physique_banc": "n0-gpu-1-pied31.5c.xml",
+    "regle": "la vitesse tenue médiane des robots debout à 10 s, à la commande la plus haute où au moins 20 sur 30 tiennent",
+    "v_etoile_cm_s": 65.08,
+    "a_cm_s": 80,
+    "debout_a": 30,
+    "v30_cm_s": 65.08,
+    "v30_a_cm_s": 80,
+    "seuil_debout": 20,
+    "vol": false,
+    "froude": 0.198,
+    "humain_kmh": 4.8,
+    "par_commande": {
+     "80": {
+      "debout": 30,
+      "vitesse_cm_s": 65.08,
+      "distance_cm": 650.8,
+      "glissement_pieds_cm": 207.6,
+      "watts_meca": 3.087,
+      "watts_joule": 17.844,
+      "cout_transport": 5.1,
+      "vol_pc": 0.0,
+      "tronc_tangage_deg": 2.93,
+      "tronc_roulis_deg": 3.9
+     },
+     "90": {
+      "debout": 11,
+      "vitesse_cm_s": 65.0,
+      "distance_cm": 650.0,
+      "glissement_pieds_cm": 202.6,
+      "watts_meca": 2.934,
+      "watts_joule": 17.067,
+      "cout_transport": 4.9,
+      "vol_pc": 0.0,
+      "tronc_tangage_deg": 2.72,
+      "tronc_roulis_deg": 3.47
+     },
+     "100": {
+      "debout": 0,
+      "vitesse_cm_s": null,
+      "distance_cm": null,
+      "glissement_pieds_cm": null,
+      "watts_meca": null,
+      "watts_joule": null,
+      "cout_transport": null,
+      "vol_pc": null,
+      "tronc_tangage_deg": null,
+      "tronc_roulis_deg": null
+     },
+     "110": {
+      "debout": 0,
+      "vitesse_cm_s": null,
+      "distance_cm": null,
+      "glissement_pieds_cm": null,
+      "watts_meca": null,
+      "watts_joule": null,
+      "cout_transport": null,
+      "vol_pc": null,
+      "tronc_tangage_deg": null,
+      "tronc_roulis_deg": null
+     }
+    }
+   },
+   "reseau": "MLP 512-256-128",
+   "lignee": [
+    "N0.1-R263-T-MK2J3-150261",
+    "N0.1-R260-A-R258-T-MK2J3",
+    "N0.1-R258-T-M-K2J3",
+    "N0.1-R254-M-K2J3",
+    "N0.1-R250-M-K2J3",
+    "N0.1-R249-K2-J3-512-256-128-150210",
+    "N0.1-R248-J3-512-256-128-150210"
+   ],
+   "onnx": 5.960464477539062e-07,
+   "modele": {
+    "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.29/navitek-n0.1-marche-2026.11.29-modele.zip",
+    "mo": 2.65,
+    "sha256": "e1d47baea314353d1f1220fb0c6beb6f005d01bd582fc4cf118ff5400448c41d"
+   },
+   "donnees": {
+    "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.29/navitek-n0.1-marche-2026.11.29-donnees.zip",
+    "mo": 7.29,
+    "sha256": "6d4eeeb1a3f7bbaced6d663311ca2d5649ac4e004b3382d5586ecd3e683ede97"
+   }
+  },
+  {
    "version": "2026.11.18.1",
    "date": "2026-11-18",
    "run": "N0.1-L20c-elan",
@@ -299,16 +394,16 @@
   }
  ],
  "cahiers": {
-  "date": "2026-11-18",
+  "date": "2026-11-29",
   "json": {
-   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-cahiers-2026-11-18.json",
-   "mo": 0.51
+   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-cahiers-2026-11-29.json",
+   "mo": 0.85
   },
   "csv": {
-   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-11-18.csv",
-   "mo": 0.29
+   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-11-29.csv",
+   "mo": 0.57
   },
-  "journaux": 163,
-  "hypotheses": 860
+  "journaux": 213,
+  "hypotheses": 1501
  }
 }
