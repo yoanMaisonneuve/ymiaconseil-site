@@ -394,16 +394,16 @@
   }
  ],
  "cahiers": {
-  "date": "2026-11-29",
+  "date": "2026-12-02",
   "json": {
-   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-cahiers-2026-11-29.json",
-   "mo": 0.85
+   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-cahiers-2026-12-02.json",
+   "mo": 0.94
   },
   "csv": {
-   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-11-29.csv",
-   "mo": 0.57
+   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-02.csv",
+   "mo": 0.62
   },
-  "journaux": 213,
-  "hypotheses": 1501
+  "journaux": 238,
+  "hypotheses": 1612
  }
 }

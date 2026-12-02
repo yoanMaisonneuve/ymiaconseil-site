@@ -8,14 +8,14 @@
 ## Pages
 
 - [The thesis](https://ymiaconseil.com/navitek/these/): question, method, results, discussion, errors, references
-- [Research log](https://ymiaconseil.com/navitek/recherche/): 213 notebooks, 1501 hypotheses with credence and verdict
+- [Research log](https://ymiaconseil.com/navitek/recherche/): 238 notebooks, 1612 hypotheses with credence and verdict
 - [Downloads](https://ymiaconseil.com/navitek/telechargements/): walking policies and benchmark data, by version and date
 - [The robot N0.1](https://ymiaconseil.com/navitek/): the humanoid to print (37 cm, 17 SG90): parts (STL, 3MF plates), bill of materials, assembly, wiring plan; version 0 (N0): https://ymiaconseil.com/navitek/n0/
 
 ## Machine-readable
 
 - [versions.json](https://ymiaconseil.com/navitek/telechargements/versions.json): every release, its walking score, file URLs, sha256
-- [Hypotheses CSV](https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-11-29.csv): every prediction and verdict
+- [Hypotheses CSV](https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-02.csv): every prediction and verdict
 
 ## Latest walking policies (PyTorch + ONNX, MuJoCo model, code; CC BY 4.0 / MIT)
 
