@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /assets/og-source.html
 Disallow: /hector/
+Disallow: /bet365/
 
 Sitemap: https://ymiaconseil.com/sitemap.xml
