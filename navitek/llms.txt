@@ -1,6 +1,7 @@
 # Navitek Robolabs
 
 > Open research by Yoan Maisonneuve and Claude: teaching N0.1, a 3D-printed 37 cm humanoid with 17 SG90 hobby servos (0.18 N·m each),
+> and its variants N0.8a and N0.8 (a changed body, and four MG92B servos of 0.34 N·m at 6 V at the two front-to-back hips and the two knees),
 > to walk like a human, in MuJoCo simulation, with PPO on one consumer GPU. Everything is published: the research log (each prediction
 > written before its run, each verdict after, failures included), the trained walking policies, the benchmark data and the code.
 > Simulated only; nothing is printed yet. Pages are in French.
@@ -8,19 +9,21 @@
 ## Pages
 
 - [The thesis](https://ymiaconseil.com/navitek/these/): question, method, results, discussion, errors, references
-- [Research log](https://ymiaconseil.com/navitek/recherche/): 238 notebooks, 1612 hypotheses with credence and verdict
+- [Research log](https://ymiaconseil.com/navitek/recherche/): 241 notebooks, 1628 hypotheses with credence and verdict
 - [Downloads](https://ymiaconseil.com/navitek/telechargements/): walking policies and benchmark data, by version and date
 - [The robot N0.1](https://ymiaconseil.com/navitek/): the humanoid to print (37 cm, 17 SG90): parts (STL, 3MF plates), bill of materials, assembly, wiring plan; version 0 (N0): https://ymiaconseil.com/navitek/n0/
 
 ## Machine-readable
 
 - [versions.json](https://ymiaconseil.com/navitek/telechargements/versions.json): every release, its walking score, file URLs, sha256
-- [Hypotheses CSV](https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-02.csv): every prediction and verdict
+- [Hypotheses CSV](https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-03.csv): every prediction and verdict
 
 ## Latest walking policies (PyTorch + ONNX, MuJoCo model, code; CC BY 4.0 / MIT)
 
 Each package has a model card or a datasheet (intended use, evaluation, known limits, compute), pinned versions and CITATION.cff.
 
+- [2026.12.03, N0.8-R292-D-150300](https://ymiaconseil.com/navitek/telechargements/2026.12.03/navitek-n0.8-marche-2026.12.03-modele.zip): fast walk, 71.63 cm/s median held over 10 s with 21/30 standing at 110 cm/s commanded, no flight phase; data: https://ymiaconseil.com/navitek/telechargements/2026.12.03/navitek-n0.8-marche-2026.12.03-donnees.zip
+- [2026.12.01, N0.8-R276-K16a-150284](https://ymiaconseil.com/navitek/telechargements/2026.12.01/navitek-n0.8a-marche-2026.12.01-modele.zip): fast walk, 71.25 cm/s median held over 10 s with 27/30 standing at 100 cm/s commanded, no flight phase; data: https://ymiaconseil.com/navitek/telechargements/2026.12.01/navitek-n0.8a-marche-2026.12.01-donnees.zip
 - [2026.11.29, N0.1-R263-T-MK2J3-150261](https://ymiaconseil.com/navitek/telechargements/2026.11.29/navitek-n0.1-marche-2026.11.29-modele.zip): fast walk, 65.08 cm/s median held over 10 s with 30/30 standing at 80 cm/s commanded, no flight phase; data: https://ymiaconseil.com/navitek/telechargements/2026.11.29/navitek-n0.1-marche-2026.11.29-donnees.zip
 - [2026.11.18.1, N0.1-L20c-elan](https://ymiaconseil.com/navitek/telechargements/2026.11.18.1/navitek-n0.1-marche-2026.11.18.1-modele.zip): walking score 0.951; data: https://ymiaconseil.com/navitek/telechargements/2026.11.18.1/navitek-n0.1-marche-2026.11.18.1-donnees.zip
 - [2026.11.18, N0.1-L18-suite-400](https://ymiaconseil.com/navitek/telechargements/2026.11.18/navitek-n0.1-marche-2026.11.18-modele.zip): walking score 0.803; data: https://ymiaconseil.com/navitek/telechargements/2026.11.18/navitek-n0.1-marche-2026.11.18-donnees.zip

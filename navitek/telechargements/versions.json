@@ -1,5 +1,5 @@
 {
- "projet": "Navitek Robolabs : apprendre à marcher à un humanoïde imprimé (N0.1, 37 cm, 17 servos SG90), en simulation",
+ "projet": "Navitek Robolabs : apprendre à marcher à nos humanoïdes imprimés (N0.1, 37 cm, 17 servos SG90 ; N0.8a et N0.8, ses variantes), en simulation",
  "auteurs": [
   "Yoan Maisonneuve",
   "Claude"
@@ -7,6 +7,198 @@
  "these": "https://ymiaconseil.com/navitek/these/",
  "licence": "CC BY 4.0 (modèles, données, textes) ; MIT (code)",
  "versions": [
+  {
+   "version": "2026.12.03",
+   "date": "2026-12-03",
+   "run": "N0.8-R292-D-150300",
+   "titre": "Le vrai N0.8 : 71,63 cm/s, droit",
+   "description": "71,63 cm/s tenus (la médiane des 21 départs debout sur 30) à 110 cm/s commandés, au banc 80 à 110 ; à 100, 23 debout et 71,19 cm/s. Le vrai N0.8 : le corps de N0.6 (la cheville et le tibia inversés, l'épaule plus haute de 2 cm), les hanches à 4,4 cm, un élastique au genou, des servos MG92B à 6 V aux deux hanches avant-arrière et aux deux genoux. Reparti d'une mère symétrique, il court droit (le tronc à −1°), les coudes naturels (R-292).",
+   "score": null,
+   "juge_10cms": null,
+   "juge_5cms": null,
+   "course": {
+    "banc": "banc-course-80-110",
+    "physique_banc": "n0-gpu-1-pied31.5c.xml",
+    "regle": "la vitesse tenue médiane des robots debout à 10 s, à la commande la plus haute où au moins 20 sur 30 tiennent",
+    "v_etoile_cm_s": 71.63,
+    "a_cm_s": 110,
+    "debout_a": 21,
+    "v30_cm_s": 70.39,
+    "v30_a_cm_s": 80,
+    "seuil_debout": 20,
+    "vol": false,
+    "froude": 0.24,
+    "humain_kmh": 5.2,
+    "par_commande": {
+     "80": {
+      "debout": 30,
+      "vitesse_cm_s": 70.39,
+      "distance_cm": 703.9,
+      "glissement_pieds_cm": 203.2,
+      "watts_meca": 6.113,
+      "watts_joule": 34.578,
+      "cout_transport": 8.9,
+      "vol_pc": 0.0,
+      "tronc_tangage_deg": 3.4,
+      "tronc_roulis_deg": 1.74
+     },
+     "90": {
+      "debout": 29,
+      "vitesse_cm_s": 71.06,
+      "distance_cm": 710.6,
+      "glissement_pieds_cm": 197.5,
+      "watts_meca": 6.47,
+      "watts_joule": 36.353,
+      "cout_transport": 9.2,
+      "vol_pc": 0.0,
+      "tronc_tangage_deg": 3.7,
+      "tronc_roulis_deg": 1.89
+     },
+     "100": {
+      "debout": 23,
+      "vitesse_cm_s": 71.19,
+      "distance_cm": 711.9,
+      "glissement_pieds_cm": 192.5,
+      "watts_meca": 6.544,
+      "watts_joule": 36.727,
+      "cout_transport": 9.3,
+      "vol_pc": 0.0,
+      "tronc_tangage_deg": 3.89,
+      "tronc_roulis_deg": 1.97
+     },
+     "110": {
+      "debout": 21,
+      "vitesse_cm_s": 71.63,
+      "distance_cm": 716.3,
+      "glissement_pieds_cm": 191.1,
+      "watts_meca": 6.589,
+      "watts_joule": 36.891,
+      "cout_transport": 9.4,
+      "vol_pc": 0.0,
+      "tronc_tangage_deg": 4.02,
+      "tronc_roulis_deg": 2.45
+     }
+    }
+   },
+   "reseau": "MLP 2 x 256",
+   "lignee": [
+    "N0.8-R292-D-150300",
+    "N0.8-R281-C-150291",
+    "N0.8-R279-V-150288",
+    "N0.8-R278-150241",
+    "N0.6-R267-L-150241",
+    "N0.6-R264-L-150241",
+    "N0.6-R259-150241"
+   ],
+   "onnx": 1.1026859283447266e-06,
+   "modele": {
+    "url": "https://ymiaconseil.com/navitek/telechargements/2026.12.03/navitek-n0.8-marche-2026.12.03-modele.zip",
+    "mo": 1.33,
+    "sha256": "57a588edbe6237ce8b2a01c7a9d8b956c84889d926e0713b2b450c73dd716325"
+   },
+   "donnees": {
+    "url": "https://ymiaconseil.com/navitek/telechargements/2026.12.03/navitek-n0.8-marche-2026.12.03-donnees.zip",
+    "mo": 7.12,
+    "sha256": "298e5f2f6f910263a81cec8e0c80d0a92adb857637d0640ad91aadf74796b318"
+   }
+  },
+  {
+   "version": "2026.12.01",
+   "date": "2026-12-01",
+   "run": "N0.8-R276-K16a-150284",
+   "titre": "N0.8a : 71,25 cm/s",
+   "description": "71,25 cm/s tenus (la médiane des 27 départs debout sur 30) à 100 cm/s commandés, au banc 80 à 110. N0.8a, c'est N0.1 avec les hanches à 4,4 cm, un élastique au genou et des servos MG92B à 6 V aux deux hanches avant-arrière et aux deux genoux (R-276).",
+   "score": null,
+   "juge_10cms": null,
+   "juge_5cms": null,
+   "course": {
+    "banc": "banc-course-80-110",
+    "physique_banc": "n0-gpu-1-pied31.5c.xml",
+    "regle": "la vitesse tenue médiane des robots debout à 10 s, à la commande la plus haute où au moins 20 sur 30 tiennent",
+    "v_etoile_cm_s": 71.25,
+    "a_cm_s": 100,
+    "debout_a": 27,
+    "v30_cm_s": 70.84,
+    "v30_a_cm_s": 90,
+    "seuil_debout": 20,
+    "vol": false,
+    "froude": 0.237,
+    "humain_kmh": 5.2,
+    "par_commande": {
+     "80": {
+      "debout": 30,
+      "vitesse_cm_s": 70.07,
+      "distance_cm": 700.7,
+      "glissement_pieds_cm": 217.7,
+      "watts_meca": 3.879,
+      "watts_joule": 25.314,
+      "cout_transport": 6.4,
+      "vol_pc": 0.0,
+      "tronc_tangage_deg": 5.59,
+      "tronc_roulis_deg": 3.29
+     },
+     "90": {
+      "debout": 30,
+      "vitesse_cm_s": 70.84,
+      "distance_cm": 708.4,
+      "glissement_pieds_cm": 214.7,
+      "watts_meca": 4.018,
+      "watts_joule": 26.283,
+      "cout_transport": 6.6,
+      "vol_pc": 0.0,
+      "tronc_tangage_deg": 5.65,
+      "tronc_roulis_deg": 3.33
+     },
+     "100": {
+      "debout": 27,
+      "vitesse_cm_s": 71.25,
+      "distance_cm": 712.5,
+      "glissement_pieds_cm": 211.6,
+      "watts_meca": 4.013,
+      "watts_joule": 26.363,
+      "cout_transport": 6.6,
+      "vol_pc": 0.0,
+      "tronc_tangage_deg": 5.59,
+      "tronc_roulis_deg": 3.32
+     },
+     "110": {
+      "debout": 25,
+      "vitesse_cm_s": 71.14,
+      "distance_cm": 711.4,
+      "glissement_pieds_cm": 208.4,
+      "watts_meca": 3.941,
+      "watts_joule": 25.821,
+      "cout_transport": 6.4,
+      "vol_pc": 0.0,
+      "tronc_tangage_deg": 5.48,
+      "tronc_roulis_deg": 3.28
+     }
+    }
+   },
+   "reseau": "MLP 512-256-128",
+   "lignee": [
+    "N0.8-R276-K16a-150284",
+    "N0.8-R275-K16-P64-150281",
+    "N0.8-R270-K16-P64",
+    "N0.1-R260-A-R258-P-MK2J3",
+    "N0.1-R258-P-M-K2J3",
+    "N0.1-R254-M-K2J3",
+    "N0.1-R250-M-K2J3",
+    "N0.1-R249-K2-J3-512-256-128-150210",
+    "N0.1-R248-J3-512-256-128-150210"
+   ],
+   "onnx": 7.748603820800781e-07,
+   "modele": {
+    "url": "https://ymiaconseil.com/navitek/telechargements/2026.12.01/navitek-n0.8a-marche-2026.12.01-modele.zip",
+    "mo": 2.66,
+    "sha256": "9664c8cb1aefd48346fc46cff579b029f760ccc41e2a5383c592f3d542355646"
+   },
+   "donnees": {
+    "url": "https://ymiaconseil.com/navitek/telechargements/2026.12.01/navitek-n0.8a-marche-2026.12.01-donnees.zip",
+    "mo": 7.28,
+    "sha256": "036c81a11d702129a2b226ace68befe240247c8d01c2ed489784d15d3d4ef18e"
+   }
+  },
   {
    "version": "2026.11.29",
    "date": "2026-11-29",
@@ -394,16 +586,16 @@
   }
  ],
  "cahiers": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "json": {
-   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-cahiers-2026-12-02.json",
-   "mo": 0.94
+   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-cahiers-2026-12-03.json",
+   "mo": 0.96
   },
   "csv": {
-   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-02.csv",
+   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-03.csv",
    "mo": 0.62
   },
-  "journaux": 238,
-  "hypotheses": 1612
+  "journaux": 241,
+  "hypotheses": 1628
  }
 }
