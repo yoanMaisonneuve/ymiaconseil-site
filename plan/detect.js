@@ -21,7 +21,11 @@
 // Aussi quand seul extract.js change : la ré-analyse refait la lecture (15 : plans réimposés, 28.10).
 // 16 : détails à décimale (« 05.1 / 400 ») et chiffres d'une police sans table de caractères (28.10).
 // 17 : les feuilles à un seul chiffre (« S4 », « M-1 ») et le point gardé à l'affichage (« A0.1 ») : jeux américains et ontariens (04.11).
-export const DETECT_VERSION = 17;
+// 18 : les feuilles imprimées en image (aucun texte) comptées, pour envoyer le poseur à la lecture OCR (P46, 10.12).
+export const DETECT_VERSION = 18;
+// Moins de textes que ça sur une feuille : c'est une image (un tampon, une date d'impression ne font pas une
+// feuille lisible). Même seuil que la page de lecture OCR (ocr.js, MIN_TEXT). P46.
+export const MIN_TEXTE_FEUILLE = 30;
 
 const SHEET_RE = /^[A-Z]{1,3}[-. ]?\d{2,4}[A-Z]?$/;
 // Un numéro à un seul chiffre : « S4 », « M-1 », « ME1 », « K2 ». Courant en Ontario et aux États-Unis (vu le 04.11 sur les jeux publics de
@@ -759,6 +763,7 @@ export function buildIndex(doc) {
     walls: wallList,
     stats: {
       pages: pages.length,
+      pagesImage: pages.filter((pg) => pg.items.length < MIN_TEXTE_FEUILLE).length,
       hotspots: out.reduce((n, p) => n + p.hotspots.length, 0),
       detailRefs: out.reduce((n, p) => n + p.hotspots.filter((hs) => hs.kind === 'detail').length, 0),
       sheetRefs: out.reduce((n, p) => n + p.hotspots.filter((hs) => hs.kind === 'sheet').length, 0),

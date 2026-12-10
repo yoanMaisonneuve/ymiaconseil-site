@@ -870,7 +870,11 @@ function renderDrawer(q) {
     }
   });
   if (!shown && !walls.length) body.append(el('div', 'note', T('Rien ne correspond.')));
-  if (!key && !ix.stats.hotspots) body.append(el('div', 'note', T('Aucun renvoi détecté dans ce plan : PDF numérisé (image) ou convention différente. La navigation par feuille fonctionne quand même.')));
+  if (!key && planImage(ix)) {
+    const n = el('div', 'note', T("Ce plan est imprimé en image : il n'a pas de texte, l'app ne peut pas y lire les bulles. Passe-le une fois à la lecture OCR, sur un ordinateur, puis importe le PDF qu'elle te donne."));
+    const a = el('a', '', T('Ouvrir la lecture OCR')); a.href = lienOcr(); a.target = '_blank'; a.rel = 'noopener';
+    n.append(document.createElement('br'), a); body.append(n);
+  } else if (!key && !ix.stats.hotspots) body.append(el('div', 'note', T('Aucun renvoi détecté dans ce plan : PDF numérisé (image) ou convention différente. La navigation par feuille fonctionne quand même.')));
 }
 $('#langBtn').textContent = LANGUE === 'en' ? 'Français' : 'English';
 $('#langBtn').addEventListener('click', () => changerLangue(LANGUE === 'en' ? 'fr' : 'en'));
@@ -931,6 +935,12 @@ function loadPdf(bytes) {
   }).promise;
 }
 
+// Un plan passé par une imprimante PDF (« [GDI] ») n'a que des images : plus de la moitié de ses feuilles sans texte.
+// Le détecteur n'y peut rien ; la page de lecture OCR du site y pose une couche de texte (P46, 10.12).
+const planImage = (ix) => !!(ix.stats.pagesImage && ix.stats.pagesImage * 2 > ix.stats.pages);
+// La page OCR : /ocr.html sur planjump.ca, /planjump/ocr.html sur ymiaconseil.com (l'app est dans /plan/ aux deux).
+const lienOcr = () => new URL(/planjump\.ca$/i.test(location.hostname) || location.hostname === '127.0.0.1' || location.hostname === 'localhost' ? '../ocr.html' : '../planjump/ocr.html', location.href).href;
+
 async function analyse(pdf) {
   const doc = await extractDocument(pdf, (n, t) => work(T('Lecture des feuilles… {n}/{t}', { n, t }), 0.15 + 0.75 * (n / t)));
   work(T('Repérage des renvois…'), 0.93);
@@ -959,6 +969,7 @@ async function importFile(file) {
     if (garde) store.askPersistence();
     plan.ephemere = !garde;   // rien à réécrire plus tard : la fiche n'existe pas dans le téléphone
     startViewer(plan, pdf);
+    if (planImage(index)) toast(T("Ce plan est imprimé en image : aucune bulle lisible. Menu → « Ouvrir la lecture OCR »."), true);
     if (!garde) toast(T('Pas de place pour garder ce plan dans le téléphone. Il reste ouvert pour cette séance seulement.'), true);
   } catch (e) {
     $('#work').hidden = true;
