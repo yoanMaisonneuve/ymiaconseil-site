@@ -73,7 +73,7 @@ footer{border-top:1px solid var(--line);padding:22px 20px 90px;font-size:14px;co
   <div>
     <h1>N0.1, l'humanoïde <em>à imprimer</em></h1>
     <p class="chapeau">37,5&nbsp;cm, 679&nbsp;g, dix-sept servos SG90 de 9&nbsp;g. Un corps imprimé en PLA sur une imprimante de
-    220&nbsp;×&nbsp;220&nbsp;mm, un Raspberry Pi Pico 2 W et quatre piles AA. En simulation, il court jusqu'à 65,1&nbsp;cm/s (son record, le 29 novembre 2026).</p>
+    220&nbsp;×&nbsp;220&nbsp;mm, un Raspberry Pi Pico 2 W et quatre piles AA. En simulation, il court jusqu'à 65,3&nbsp;cm/s (son record, le 29 novembre 2026).</p>
     <div class="chiffres">
       <div><b>17</b><span>servos SG90</span></div>
       <div><b>46</b><span>pièces imprimées</span></div>
@@ -145,7 +145,7 @@ deux étriers debout et deux couchés, à casser, pour choisir le sens d'impress
 <h2 id="pieds">Les pieds&nbsp;: le soulier de 31,5&nbsp;mm</h2>
 <figure><img src="n01/n01-pied.png" alt="Le pied de N0.1, le soulier de 31,5 mm : de côté sous l'étrier de la cheville, la semelle inclinée de 15° et la cale ; de trois quarts, la pointe et le talon arrondis vus de dessus ; posé sur sa face intérieure pour l'impression." width="1650" height="572">
 <figcaption>Le pied gauche, de la CAO&nbsp;: sous l'étrier de la cheville (en gris), de trois quarts, et posé pour l'impression.</figcaption></figure>
-<p><strong>Le soulier de 31,5&nbsp;mm de large</strong> (décision de Yoan, le 19 novembre)&nbsp;: plus étroit que le premier pied (40,5&nbsp;mm),
+<p><strong>Le soulier de 31,5&nbsp;mm de large</strong> (décision du fondateur, le 19 novembre)&nbsp;: plus étroit que le premier pied (40,5&nbsp;mm),
 chaque pied garde son centre, et il reste 13,5&nbsp;mm entre les deux au lieu de 3&nbsp;; arrondi vu de dessus, la pointe et le talon, comme
 un soulier. La marche, réapprise en le rétrécissant de 2&nbsp;mm au plus à la fois, y tient 20 à 23 départs sur 30 de 10 à 20&nbsp;cm/s, et
 les pieds ne se touchent plus que 1,8&nbsp;% du temps au lieu de 7,2 (<a href="/navitek/recherche/">R-204</a>)&nbsp;; la marche lente reste à
@@ -198,7 +198,7 @@ l'épaule sur le côté (11, 14), qui se visse au torse.</li>
 plaque&nbsp;; chaque fil orange va à sa broche du Pico. <strong>Le + des servos ne passe jamais par le Pico</strong>&nbsp;: il part des piles.
 <strong>La masse est commune</strong>&nbsp;: le rail brun est relié à une masse du Pico. La diode alimente le Pico par VSYS quand il marche seul,
 et empêche l'USB et les piles de se battre. Le détail de N0, qui vaut pour N0.1&nbsp;: <a href="/navitek/n0/#cablage">le câblage de N0</a>.</p>
-<h3>Le plan des broches (le Pico seul, décision de Yoan le 18 novembre)</h3>
+<h3>Le plan des broches (le Pico seul, décision du fondateur le 18 novembre)</h3>
 <div class="tab"><table><thead><tr><th>N°</th><th>Le servo</th><th>Broche</th><th>Patte</th><th>Le signal</th></tr></thead><tbody><tr><td><span class='num'>1</span></td><td>Jambe gauche : la hanche, vers l&#x27;avant</td><td class='n'>GP0</td><td class='n'>1</td><td>PWM</td></tr><tr><td><span class='num'>2</span></td><td>Jambe gauche : la hanche, sur le côté</td><td class='n'>GP1</td><td class='n'>2</td><td>PWM</td></tr><tr><td><span class='num'>3</span></td><td>Jambe gauche : le genou</td><td class='n'>GP2</td><td class='n'>4</td><td>PWM</td></tr><tr><td><span class='num'>4</span></td><td>Jambe gauche : la cheville, vers l&#x27;avant</td><td class='n'>GP3</td><td class='n'>5</td><td>PWM</td></tr><tr><td><span class='num'>5</span></td><td>Jambe gauche : la cheville, sur le côté</td><td class='n'>GP4</td><td class='n'>6</td><td>PWM</td></tr><tr><td><span class='num'>6</span></td><td>Jambe droite : la hanche, vers l&#x27;avant</td><td class='n'>GP5</td><td class='n'>7</td><td>PWM</td></tr><tr><td><span class='num'>7</span></td><td>Jambe droite : la hanche, sur le côté</td><td class='n'>GP6</td><td class='n'>9</td><td>PWM</td></tr><tr><td><span class='num'>8</span></td><td>Jambe droite : le genou</td><td class='n'>GP7</td><td class='n'>10</td><td>PWM</td></tr><tr><td><span class='num'>9</span></td><td>Jambe droite : la cheville, vers l&#x27;avant</td><td class='n'>GP8</td><td class='n'>11</td><td>PWM</td></tr><tr><td><span class='num'>10</span></td><td>Jambe droite : la cheville, sur le côté</td><td class='n'>GP9</td><td class='n'>12</td><td>PWM</td></tr><tr><td><span class='num'>11</span></td><td>Bras gauche : l&#x27;épaule, sur le côté (les bras en avion)</td><td class='n'>GP10</td><td class='n'>14</td><td>PWM</td></tr><tr><td><span class='num'>12</span></td><td>Bras gauche : l&#x27;épaule, vers l&#x27;avant</td><td class='n'>GP11</td><td class='n'>15</td><td>PWM</td></tr><tr><td><span class='num'>13</span></td><td>Bras gauche : le coude</td><td class='n'>GP12</td><td class='n'>16</td><td>PWM</td></tr><tr><td><span class='num'>14</span></td><td>Bras droite : l&#x27;épaule, sur le côté (les bras en avion)</td><td class='n'>GP13</td><td class='n'>17</td><td>PWM</td></tr><tr><td><span class='num'>15</span></td><td>Bras droite : l&#x27;épaule, vers l&#x27;avant</td><td class='n'>GP14</td><td class='n'>19</td><td>PWM</td></tr><tr><td><span class='num'>16</span></td><td>Bras droite : le coude</td><td class='n'>GP15</td><td class='n'>20</td><td>PWM</td></tr><tr><td><span class='num'>17</span></td><td>Tête : le cou</td><td class='n'>GP16</td><td class='n'>21</td><td>PIO (une machine d'état du Pico)</td></tr></tbody></table></div>
 
 <h2 id="simulation">Ce qu'il fait, en simulation</h2>
@@ -225,7 +225,7 @@ autrement, par un élève qui imite la marche qui voit tout&nbsp;; elle demander
 <a class="bouton b2" href="n01/fichiers/navitek-n01-step.zip" download>La CAO, STEP et n0.py (0,6&nbsp;Mo)</a>
 <a class="bouton b2" href="/navitek/telechargements/">Le modèle de marche et le robot pour MuJoCo</a>
 </div>
-<p class="note">Une question, une pièce qui ne va pas, une photo de votre impression&nbsp;: <a href="mailto:yoan@ymiaconseil.com">yoan@ymiaconseil.com</a>.</p>
+<p class="note">Une question, une pièce qui ne va pas, une photo de votre impression&nbsp;: <a href="mailto:contact@navitekrobolabs.com">contact@navitekrobolabs.com</a>.</p>
 </div>
 </main>
 <footer><div class="in"><a href="/">YM IA Conseil</a> &middot; <a href="/navitek/these/">La thèse</a> &middot; <a href="/navitek/n0/">N0, la version 0</a></div></footer>

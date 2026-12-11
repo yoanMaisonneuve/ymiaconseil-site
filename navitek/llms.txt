@@ -1,6 +1,6 @@
 # Navitek Robolabs
 
-> Open research by Yoan Maisonneuve and Claude: teaching N0.1, a 3D-printed 37 cm humanoid with 17 SG90 hobby servos (0.18 N·m each),
+> Open research by Navitek Robolabs (its founder and Claude): teaching N0.1, a 3D-printed 37 cm humanoid with 17 SG90 hobby servos (0.18 N·m each),
 > and its variants N0.8a and N0.8 (a changed body, and four MG92B servos of 0.34 N·m at 6 V at the two front-to-back hips and the two knees),
 > to walk like a human, in MuJoCo simulation, with PPO on one consumer GPU. Everything is published: the research log (each prediction
 > written before its run, each verdict after, failures included), the trained walking policies, the benchmark data and the code.
@@ -9,14 +9,14 @@
 ## Pages
 
 - [The thesis](https://ymiaconseil.com/navitek/these/): question, method, results, discussion, errors, references
-- [Research log](https://ymiaconseil.com/navitek/recherche/): 241 notebooks, 1628 hypotheses with credence and verdict
+- [Research log](https://ymiaconseil.com/navitek/recherche/): 277 notebooks, 1924 hypotheses with credence and verdict
 - [Downloads](https://ymiaconseil.com/navitek/telechargements/): walking policies and benchmark data, by version and date
 - [The robot N0.1](https://ymiaconseil.com/navitek/): the humanoid to print (37 cm, 17 SG90): parts (STL, 3MF plates), bill of materials, assembly, wiring plan; version 0 (N0): https://ymiaconseil.com/navitek/n0/
 
 ## Machine-readable
 
 - [versions.json](https://ymiaconseil.com/navitek/telechargements/versions.json): every release, its walking score, file URLs, sha256
-- [Hypotheses CSV](https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-03.csv): every prediction and verdict
+- [Hypotheses CSV](https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-11.csv): every prediction and verdict
 
 ## Latest walking policies (PyTorch + ONNX, MuJoCo model, code; CC BY 4.0 / MIT)
 

@@ -1,8 +1,7 @@
 {
  "projet": "Navitek Robolabs : apprendre à marcher à nos humanoïdes imprimés (N0.1, 37 cm, 17 servos SG90 ; N0.8a et N0.8, ses variantes), en simulation",
  "auteurs": [
-  "Yoan Maisonneuve",
-  "Claude"
+  "Navitek Robolabs"
  ],
  "these": "https://ymiaconseil.com/navitek/these/",
  "licence": "CC BY 4.0 (modèles, données, textes) ; MIT (code)",
@@ -286,12 +285,12 @@
    "modele": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.29/navitek-n0.1-marche-2026.11.29-modele.zip",
     "mo": 2.65,
-    "sha256": "e1d47baea314353d1f1220fb0c6beb6f005d01bd582fc4cf118ff5400448c41d"
+    "sha256": "29a7cb3021b744330b58ac7ba22a51c837c1eb113b92d76b9e2ec0d68e626726"
    },
    "donnees": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.29/navitek-n0.1-marche-2026.11.29-donnees.zip",
     "mo": 7.29,
-    "sha256": "6d4eeeb1a3f7bbaced6d663311ca2d5649ac4e004b3382d5586ecd3e683ede97"
+    "sha256": "fbd4a77a4584ad9083e51f9332c7e75e2de491dd55a3b319766518feca4d3edc"
    }
   },
   {
@@ -299,7 +298,7 @@
    "date": "2026-11-18",
    "run": "N0.1-L20c-elan",
    "titre": "La première qui atteint la cible",
-   "description": "44° entre les jambes et la jambe de devant posée tendue (le genou à 4,7°) à 10 cm/s, 0,93 fois la vitesse, 29 départs sur 30 debout ; elle marche aussi à 15 et 20 cm/s (0,90 et 0,83 fois). Partie lancée dans le grand pas, l'idée de Yoan (R-201).",
+   "description": "44° entre les jambes et la jambe de devant posée tendue (le genou à 4,7°) à 10 cm/s, 0,93 fois la vitesse, 29 départs sur 30 debout ; elle marche aussi à 15 et 20 cm/s (0,90 et 0,83 fois). Partie lancée dans le grand pas, l'idée du fondateur (R-201).",
    "score": {
     "N1": 1.0,
     "N2": 1.0,
@@ -586,16 +585,16 @@
   }
  ],
  "cahiers": {
-  "date": "2026-12-03",
+  "date": "2026-12-11",
   "json": {
-   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-cahiers-2026-12-03.json",
-   "mo": 0.96
+   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-cahiers-2026-12-11.json",
+   "mo": 1.1
   },
   "csv": {
-   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-03.csv",
-   "mo": 0.62
+   "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-11.csv",
+   "mo": 0.75
   },
-  "journaux": 241,
-  "hypotheses": 1628
+  "journaux": 277,
+  "hypotheses": 1924
  }
 }
