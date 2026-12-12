@@ -93,12 +93,12 @@
    "modele": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.12.03/navitek-n0.8-marche-2026.12.03-modele.zip",
     "mo": 1.33,
-    "sha256": "57a588edbe6237ce8b2a01c7a9d8b956c84889d926e0713b2b450c73dd716325"
+    "sha256": "49462d1e415f4f539bd04923e64fd2031cd986633eb3ef8fb7951972b2b80a4d"
    },
    "donnees": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.12.03/navitek-n0.8-marche-2026.12.03-donnees.zip",
     "mo": 7.12,
-    "sha256": "298e5f2f6f910263a81cec8e0c80d0a92adb857637d0640ad91aadf74796b318"
+    "sha256": "096f0395bb0ebddd0714c825c352ef97296c1ae59138b728a52e6ef6f435796d"
    }
   },
   {
@@ -190,12 +190,12 @@
    "modele": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.12.01/navitek-n0.8a-marche-2026.12.01-modele.zip",
     "mo": 2.66,
-    "sha256": "9664c8cb1aefd48346fc46cff579b029f760ccc41e2a5383c592f3d542355646"
+    "sha256": "68a54e4fc1a5eac2950d75a91e0405e1afd8f62a97dce0cffcb5e3d300955f44"
    },
    "donnees": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.12.01/navitek-n0.8a-marche-2026.12.01-donnees.zip",
     "mo": 7.28,
-    "sha256": "036c81a11d702129a2b226ace68befe240247c8d01c2ed489784d15d3d4ef18e"
+    "sha256": "7957472de4ed11ddb0e84cf8276f6d3a006c935d313fdc4d3d66c08357d9aa26"
    }
   },
   {
@@ -361,12 +361,12 @@
    "modele": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.18.1/navitek-n0.1-marche-2026.11.18.1-modele.zip",
     "mo": 0.94,
-    "sha256": "e814bcd3f4f4038e72c8e7c87a8caa1c5a986bbc1c0a5d7956ee8a7f95982dfe"
+    "sha256": "fded5542d9cec0d0e7d8b687fa462b65feb26c57df8f73472fee1061c392a2a4"
    },
    "donnees": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.18.1/navitek-n0.1-marche-2026.11.18.1-donnees.zip",
     "mo": 8.28,
-    "sha256": "3bd18af7b9c50083e422b08b1e97fab1ec04003e89f0b829607c9a2d40703c0b"
+    "sha256": "d4075e731452a82d37cb9f284c5dc255f7777ccd3571b046a285592b3b3c5141"
    }
   },
   {
@@ -435,12 +435,12 @@
    "modele": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.18/navitek-n0.1-marche-2026.11.18-modele.zip",
     "mo": 0.94,
-    "sha256": "000c1cc02e9ad0e2bf74bcf79e2390cc561af9a6418e0ef671192c30701d834f"
+    "sha256": "6572686b2bf7bea1e86df28940918badd1bf654bec42089a734800f46c385a01"
    },
    "donnees": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.18/navitek-n0.1-marche-2026.11.18-donnees.zip",
     "mo": 4.17,
-    "sha256": "f6f8e5af5178429e7b394930b8d0967c6b8908256c6d750046f20f6704a52b06"
+    "sha256": "210691a07fed7d7ed1d6a950046f5367b972ef64714a965eb4558a452324b30a"
    }
   },
   {
@@ -505,12 +505,12 @@
    "modele": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.17/navitek-n0.1-marche-2026.11.17-modele.zip",
     "mo": 0.94,
-    "sha256": "3665e9be4f958b48afa66077e32904024c104d108da68db771f4b9e64d04d7ad"
+    "sha256": "e989d4cb3f0ee191e32abea3863fe9dbea1ccfaf99729687f4fa4ef5e4189106"
    },
    "donnees": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.17/navitek-n0.1-marche-2026.11.17-donnees.zip",
     "mo": 4.16,
-    "sha256": "ebd63c7ec02aa3ebd129d828e64310d79565e66369b1d642f62208bccf919d1f"
+    "sha256": "407a0daa91e73bfb8b4ca50259458762cade5752c08d4e2f880e42b35bc98ade"
    }
   },
   {
@@ -575,12 +575,12 @@
    "modele": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.16/navitek-n0.1-marche-2026.11.16-modele.zip",
     "mo": 0.94,
-    "sha256": "09d95dd66b99e00b20e77e2800784dab6a928c15f1172b8f26508a1d05caa95f"
+    "sha256": "9d0577716aefac9760e7450583441a9501cf53d5b1b5b11b240bd9d7e5e7388b"
    },
    "donnees": {
     "url": "https://ymiaconseil.com/navitek/telechargements/2026.11.16/navitek-n0.1-marche-2026.11.16-donnees.zip",
     "mo": 4.14,
-    "sha256": "2bdb4d3d5725cde42c7e446132c23c48e4d6f74cd45a0b41a342c2620d14cbb0"
+    "sha256": "9e49de7ffd2fd1a957ecd7963c5413c414215b2806f3eb0fa08d093086702ec7"
    }
   }
  ],
@@ -588,13 +588,13 @@
   "date": "2026-12-11",
   "json": {
    "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-cahiers-2026-12-11.json",
-   "mo": 1.1
+   "mo": 1.11
   },
   "csv": {
    "url": "https://ymiaconseil.com/navitek/telechargements/cahiers/navitek-hypotheses-2026-12-11.csv",
-   "mo": 0.75
+   "mo": 0.76
   },
-  "journaux": 277,
-  "hypotheses": 1924
+  "journaux": 278,
+  "hypotheses": 1944
  }
 }

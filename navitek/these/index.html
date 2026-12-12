@@ -146,13 +146,13 @@ v.addEventListener('change',function(){a.playbackRate=parseFloat(v.value);});})(
     la pointe relevée, le talon arrière levé (la référence refaite le 18 novembre, R-198). Simulé dans MuJoCo, aux couples réels des SG90.</figcaption>
   </figure>
   <div class="chiffres">
-    <div><b>277</b><span>cahiers de recherche, du 6 octobre au 11 décembre 2026</span></div>
-    <div><b>1 924</b><span>prédictions écrites avant l'essai</span></div>
-    <div><b>934</b><span>réfutées : on les publie aussi</span></div>
-    <div><b>116,6&nbsp;G</b><span>pas de simulation (1 968 apprentissages)</span></div>
-    <div><b>173</b><span>erreurs notées, chacune avec sa règle</span></div>
+    <div><b>278</b><span>cahiers de recherche, du 6 octobre au 11 décembre 2026</span></div>
+    <div><b>1 944</b><span>prédictions écrites avant l'essai</span></div>
+    <div><b>937</b><span>réfutées : on les publie aussi</span></div>
+    <div><b>117,7&nbsp;G</b><span>pas de simulation (1 996 apprentissages)</span></div>
+    <div><b>175</b><span>erreurs notées, chacune avec sa règle</span></div>
   </div>
-  <p class="note">Les comptes du 11 décembre 2026 à 08&nbsp;h&nbsp;58 (le même instantané que <a href="https://navitekrobolabs.com/projet/">le projet en une page</a>).</p>
+  <p class="note">Les comptes du 11 décembre 2026 à 19&nbsp;h&nbsp;35 (le même instantané que <a href="https://navitekrobolabs.com/projet/">le projet en une page</a>).</p>
   <div class='encadre' style='margin-top:18px'><h3>Télécharger, pour s'en servir</h3><p>La dernière version publiée du modèle de marche de N0.1 (version 2026.11.29, R263-T-MK2J3-150261) et ses données&nbsp;: les poids, le même réseau en ONNX, le robot pour MuJoCo, le code et tous les départs de son banc. Licences&nbsp;: <a href='https://creativecommons.org/licenses/by/4.0/deed.fr'>CC&nbsp;BY&nbsp;4.0</a> (modèles, données, textes)&nbsp;; <a href='https://opensource.org/license/mit'>MIT</a> (code).</p><p><a class='bouton' href='../telechargements/2026.11.29/navitek-n0.1-marche-2026.11.29-modele.zip'>Le modèle (2,65&nbsp;Mo)</a> <a class='bouton b2' href='../telechargements/2026.11.29/navitek-n0.1-marche-2026.11.29-donnees.zip'>Les données (7,29&nbsp;Mo)</a> <a href='../telechargements/'>toutes les versions</a> (dont celles de ses variantes N0.8a et N0.8, nommées dans le manifeste)</p><p class='note'>Les empreintes SHA-256, pour vérifier un fichier reçu&nbsp;: le modèle, <code class='empreinte'>29a7cb3021b744330b58ac7ba22a51c837c1eb113b92d76b9e2ec0d68e626726</code>&nbsp;; les données, <code class='empreinte'>fbd4a77a4584ad9083e51f9332c7e75e2de491dd55a3b319766518feca4d3edc</code>.</p></div>
 </header>
 <nav aria-label='Table des matières'><p class='code' style='margin-top:4px'>Table des matières</p><ol class='toc'><li><a href='#resume'><span>·</span>Résumé</a></li><li><a href='#ch1'><span>1</span>Introduction</a></li><li><a href='#ch2'><span>2</span>Ce qui existe</a></li><li><a href='#ch3'><span>3</span>Le robot</a></li><li><a href='#ch4'><span>4</span>La méthode</a></li><li><a href='#ch5'><span>5</span>Les résultats</a></li><li><a href='#ch6'><span>6</span>Discussion</a></li><li><a href='#ch7'><span>7</span>Conclusion et suite</a></li><li><a href='#annexes'><span>·</span>Annexes</a></li><li><a href='#declaration'><span>·</span>Déclaration d'usage de l'IA</a></li><li><a href='#references'><span>·</span>Références</a></li></ol></nav><h2 id='resume' data-chapitre="Résumé"><span class='n' aria-hidden='true'>Résumé</span>Résumé</h2><div class="resume">
@@ -162,7 +162,7 @@ le pied&nbsp;? Nous l'apprenons en simulation (MuJoCo), sur une carte graphique 
 par apprentissage par renforcement (PPO), en imitant une marche de référence tirée d'une photo d'un pas humain (R-190), puis, pour la
 course, une course humaine de la base de capture de mouvement de Carnegie Mellon (R-246).</p>
 <p>La méthode est celle d'un cahier de laboratoire tenu en public&nbsp;: chaque essai écrit sa prédiction avant de tourner et son verdict
-après (1 924 prédictions dans 277 cahiers&nbsp;: 700 confirmées, 119 en partie, 934 réfutées)&nbsp;; toute mesure
+après (1 944 prédictions dans 278 cahiers&nbsp;: 702 confirmées, 120 en partie, 937 réfutées)&nbsp;; toute mesure
 nouvelle passe d'abord sur un cas dont on connaît la réponse&nbsp;; aucun résultat n'est annoncé avant d'avoir été vu en film. Un score de
 la marche, de 0 à 1, pèse quatre niveaux débloqués dans l'ordre&nbsp;: les grands pas, la vitesse, la fluidité, la sûreté.</p>
 <p>Résultats, à ce jour et en simulation&nbsp;: une marche droite qui obéit à 2, 5 et 10&nbsp;cm/s, un saut amorti depuis 6&nbsp;cm, un
@@ -523,7 +523,7 @@ la simulation ne connaît qu'à moitié. La marche visée demande à la cheville
 cycle&nbsp;; l'inertie de ses rotors n'est pas mesurée. Et à 5&nbsp;cm/s, la marche n'est pas encore dynamique&nbsp;: l'élan seul ne
 porterait le corps par-dessus le pied qu'à 39&nbsp;cm/s.</p>
 <h3>6.3 Les erreurs, comme des données</h3>
-<p>Nous en avons noté 173, chacune avec la règle qu'elle a laissée. Quelques-unes&nbsp;: un saut de 25&nbsp;cm qui était un robot
+<p>Nous en avons noté 175, chacune avec la règle qu'elle a laissée. Quelques-unes&nbsp;: un saut de 25&nbsp;cm qui était un robot
 tombant à travers le sol (E85)&nbsp;; un escalier annoncé sans escalier dans la physique (E101)&nbsp;; un genou «&nbsp;tendu&nbsp;» mesuré
 au mauvais instant (E102)&nbsp;; des numéros de cahier pris deux fois (E103). Une erreur publiée coûte moins qu'une erreur cachée.</p><h2 id='ch7' data-chapitre="7. Conclusion et suite"><span class='n'>Chapitre 7</span>Conclusion et suite</h2><p>Un humanoïde de 37,5&nbsp;cm aux servos de 9&nbsp;g apprend, en simulation, une marche droite, encaisse une chute, monte de
 petites marches et pose le talon comme un vrai pas humain&nbsp;: 44° entre les jambes, la jambe de devant tendue (le genou à 4,7°), à la
@@ -537,7 +537,7 @@ n'achètent qu'un centimètre par seconde en médiane (R-262)&nbsp;: la suite pa
 C'est la voie de ses variantes N0.8a et N0.8 (71,25 et 75,29&nbsp;cm/s, R-276 et R-304), hors du cadre de cette thèse.</p>
 <p><strong>Ensuite</strong>&nbsp;: imprimer le premier gabarit, mesurer un vrai SG90, et passer du jumeau simulé au robot sur la table.
 Rien n'est encore imprimé.</p><h2 id='annexes' data-chapitre="Annexes"><span class='n' aria-hidden='true'>Annexes</span>Annexes</h2><div class="encadre"><h3>A. Le cahier de recherche</h3>
-<p>277 cahiers et 1 924 prédictions&nbsp;: 700 confirmées, 119 en partie, 934 réfutées, 76 à revoir, 95 en
+<p>278 cahiers et 1 944 prédictions&nbsp;: 702 confirmées, 120 en partie, 937 réfutées, 76 à revoir, 109 en
 attente. Chacun&nbsp;: la question, la prédiction avec sa crédence, le dispositif, le verdict, les films. <a href="/navitek/recherche/">Le
 cahier de recherche</a>.</p></div>
 <div class="encadre"><h3>B. Les films</h3>
@@ -593,7 +593,7 @@ robots ouverts, la marche humaine, l'usage de l'IA en recherche.</dd></div>
 <li>Chaque nombre de ces pages est calculé des données par un script, à chaque construction&nbsp;; rien n'est retouché à la main.</li>
 <li>Chaque prédiction est écrite avant l'essai, avec sa crédence&nbsp;; chaque verdict après, réfutations comprises.</li>
 <li>Chaque mesure ou récompense nouvelle passe d'abord sur un cas connu&nbsp;; chaque résultat se regarde en film avant d'être annoncé.</li>
-<li>Chaque erreur est publiée avec la règle qu'elle laisse&nbsp;: 173 à ce jour.</li>
+<li>Chaque erreur est publiée avec la règle qu'elle laisse&nbsp;: 175 à ce jour.</li>
 <li>Chaque référence est vérifiée à sa source&nbsp;: le DOI ou le numéro arXiv mène à l'article cité, avec les auteurs, le volume et
 les pages écrits ici (le 18 novembre 2026, puis toutes revérifiées le 11 décembre 2026).</li>
 <li>Aucune image n'est produite par un modèle génératif&nbsp;: les figures et les films sont des rendus de la simulation ou des graphiques

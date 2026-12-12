@@ -1,4 +1,4 @@
-/* Le menu de Navitek (Yoan, 18.11.2026 08:13 : « une petite bulle, trois lignes, qui ouvre un menu ; je sélectionne la page que je veux »).
+/* Le menu de Navitek (le fondateur, 18.11.2026 08:13 : « une petite bulle, trois lignes, qui ouvre un menu ; je sélectionne la page que je veux »).
    Une bulle fixe en bas à droite, sur toutes les pages de /navitek/ ; elle ouvre un tiroir sur le côté : la thèse, le robot, le cahier de
    recherche, les films, les autres robots ; sur la page de la thèse, ses chapitres. Source : navitek-recherche/menu_navitek.js, copiée par
    construire_these.py dans le site (/navitek/menu.js). Chaque générateur de page Navitek ajoute <script src="/navitek/menu.js" defer>. */
@@ -97,7 +97,7 @@
       });
       h += "</ul>";
     }
-    h += "<p class='nvk-pied'>Une recherche ouverte de Yoan Maisonneuve et Claude. <a href='/'>YM IA Conseil</a></p>";
+    h += "<p class='nvk-pied'>Une recherche ouverte de Navitek Robolabs et Claude. <a href='/'>YM IA Conseil</a></p>";
     tiroir.innerHTML = h;
 
     document.body.appendChild(voile);
